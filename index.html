@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="مدرسه هوشمند؛ آموزش دروس مدرسه، درس‌نامه، تمرین و آزمون برای همه پایه‌ها.">
+<title>مدرسه هوشمند | یادگیری ساده‌تر</title>
+<style>
+:root{--navy:#14213d;--blue:#3157d5;--sky:#eaf0ff;--mint:#dff7ef;--ink:#20283a;--muted:#68738a;--paper:#f7f9fd;--white:#fff;--line:#e5eaf3}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--navy);font-size:1.12rem}
+.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#3157d5,#6c8cff);display:grid;place-items:center;color:#fff;font-size:22px}
+nav{display:flex;gap:22px;color:var(--muted);font-size:.92rem}
+nav a:hover{color:var(--blue)}.navbtn,.primary{background:var(--blue);color:#fff;padding:10px 17px;border-radius:12px;font-weight:700;border:0;cursor:pointer}
+.hero{padding:64px 0 48px;background:radial-gradient(circle at 85% 20%,#dfe8ff 0,transparent 32%),linear-gradient(120deg,#f5f8ff,#edf8f5)}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:35px}
+.eyebrow{color:var(--blue);font-weight:700;font-size:.9rem}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.35;color:var(--navy);margin:12px 0}
+.hero p{color:var(--muted);max-width:620px;font-size:1.05rem}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.secondary{padding:10px 17px;border:1px solid #cbd5ee;border-radius:12px;color:var(--navy);font-weight:700;background:#fff}
+.hero-art{background:#fff;border:1px solid var(--line);border-radius:28px;padding:26px;box-shadow:0 18px 50px #243a6812}
+.book-stack{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mini{padding:20px 14px;border-radius:18px;background:var(--sky);text-align:center;font-weight:700;color:var(--navy)}
+.mini:nth-child(2){background:var(--mint)}.mini:nth-child(3){background:#fff2dc}.mini:nth-child(4){background:#f5eaff}
+.mini span{display:block;font-size:2rem;margin-bottom:5px}
+section{padding:48px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:22px}
+h2{margin:0;color:var(--navy);font-size:1.7rem}.muted{color:var(--muted);margin:5px 0 0}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
+input,select{font:inherit;border:1px solid var(--line);background:#fff;padding:12px 14px;border-radius:12px;color:var(--ink);min-width:190px;outline-color:var(--blue)}
+input{flex:1}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 30px #1d31500d}
+.card-icon{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:1.55rem;background:var(--sky);margin-bottom:12px}
+.card h3{margin:0 0 5px;color:var(--navy)}.card p{margin:0 0 14px;color:var(--muted);font-size:.92rem}
+.tag{display:inline-block;background:#f0f3fa;color:#52617d;border-radius:20px;padding:3px 10px;font-size:.78rem}
+.card button{margin-top:12px;background:#eef2ff;color:var(--blue);border:0;border-radius:10px;padding:9px 13px;font:inherit;font-weight:700;cursor:pointer}
+.banner{background:var(--navy);color:#fff;border-radius:24px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.banner h2{color:#fff}.banner p{color:#d7deef;margin-bottom:0}
+.quiz{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;max-width:720px}
+.quiz button.option{display:block;width:100%;text-align:right;margin:9px 0;padding:12px;border:1px solid var(--line);background:#fff;border-radius:11px;font:inherit;cursor:pointer}
+.quiz button.option:hover{border-color:var(--blue);background:#f5f7ff}
+#feedback{font-weight:700;margin-top:12px;min-height:28px}
+footer{background:#111d35;color:#dce4f7;padding:32px 0;margin-top:35px}
+footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer small{color:#aab6d0}
+@media(max-width:760px){nav{display:none}.hero-grid{grid-template-columns:1fr}.hero{padding-top:42px}.grid{grid-template-columns:1fr 1fr}.section-head{display:block}.banner{display:block}.banner .primary{margin-top:15px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.navbtn{font-size:.8rem;padding:8px 10px}h1{font-size:2rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><span class="logo">🎓</span> مدرسه هوشمند</a>
+  <nav><a href="#subjects">درس‌ها</a><a href="#grades">پایه‌ها</a><a href="#quiz">آزمون کوتاه</a></nav>
+  <a class="navbtn" href="#subjects">شروع یادگیری</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+  <div><span class="eyebrow">یادگیری، قدم‌به‌قدم و باانگیزه</span>
+    <h1>هر روز یک قدم<br>به دانایی نزدیک‌تر شو.</h1>
+    <p>به مدرسه هوشمند خوش آمدی! اینجا می‌توانی درس‌های مدرسه را مرور کنی، با موضوعات مختلف آشنا شوی و با یک آزمون کوتاه دانسته‌هایت را بسنجی.</p>
+    <div class="hero-actions"><a class="primary" href="#subjects">دیدن درس‌ها</a><a class="secondary" href="#quiz">شرکت در آزمون کوتاه</a></div>
+  </div>
+  <div class="hero-art"><div class="book-stack">
+    <div class="mini"><span>📐</span>ریاضی</div><div class="mini"><span>🔬</span>علوم</div>
+    <div class="mini"><span>📚</span>فارسی</div><div class="mini"><span>🌍</span>مطالعات</div>
+  </div></div>
+</div></section>
+
+<section id="grades"><div class="wrap">
+  <div class="section-head"><div><h2>برای همه پایه‌ها</h2><p class="muted">پایه تحصیلی‌ات را انتخاب کن تا درس‌های مرتبط را ببینی.</p></div></div>
+  <div class="toolbar"><select id="grade"><option value="همه پایه‌ها">همه پایه‌ها</option><option>اول ابتدایی</option><option>دوم ابتدایی</option><option>سوم ابتدایی</option><option>چهارم ابتدایی</option><option>پنجم ابتدایی</option><option>ششم ابتدایی</option><option>هفتم</option><option>هشتم</option><option>نهم</option><option>دهم</option><option>یازدهم</option><option>دوازدهم</option></select>
+  <input id="search" type="search" placeholder="جست‌وجوی درس، مثل ریاضی یا علوم..." aria-label="جست‌وجوی درس"></div>
+</div></section>
+
+<section id="subjects" style="padding-top:0"><div class="wrap">
+  <div class="section-head"><div><h2>درس‌ها و موضوعات</h2><p class="muted">یک موضوع را انتخاب کن تا مسیر یادگیری‌ات را شروع کنی.</p></div></div>
+  <div class="grid" id="cards">
+    <article class="card" data-name="ریاضی" data-grades="همه"><div class="card-icon">📐</div><h3>ریاضی</h3><p>تمرین حل مسئله، محاسبات و مفاهیم ریاضی.</p><span class="tag">همه پایه‌ها</span><br><button onclick="showInfo('ریاضی')">مشاهده درس‌ها</button></article>
+    <article class="card" data-name="علوم تجربی علوم" data-grades="همه"><div class="card-icon">🔬</div><h3>علوم تجربی</h3><p>آشنایی با طبیعت، بدن انسان، انرژی و آزمایش‌ها.</p><span class="tag">همه پایه‌ها</span><br><button onclick="showInfo('علوم تجربی')">مشاهده درس‌ها</button></article>
+    <article class="card" data-name="فارسی ادبیات" data-grades="همه"><div class="card-icon">📚</div><h3>فارسی و نگارش</h3><p>خواندن، نوشتن، واژگان و درک مطلب.</p><span class="tag">همه پایه‌ها</span><br><button onclick="showInfo('فارسی و نگارش')">مشاهده درس‌ها</button></article>
+    <article class="card" data-name="زبان انگلیسی" data-grades="همه"><div class="card-icon">🔤</div><h3>زبان انگلیسی</h3><p>واژگان، مکالمه، دستور زبان و خواندن.</p><span class="tag">همه پایه‌ها</span><br><button onclick="showInfo('زبان انگلیسی')">مشاهده درس‌ها</button></article>
+    <article class="card" data-name="مطالعات اجتماعی تاریخ جغرافیا" data-grades="همه"><div class="card-icon">🌍</div><h3>مطالعات اجتماعی</h3><p>تاریخ، جغرافیا، جامعه و مهارت‌های زندگی.</p><span class="tag">همه پایه‌ها</span><br><button onclick="showInfo('مطالعات اجتماعی')">مشاهده درس‌ها</button></article>
+    <article class="card" data-name="قرآن هدیه‌های آسمان دینی" data-grades="همه"><div class="card-icon">✨</div><h3>قرآن و آموزش دینی</h3><p>آموزش مفاهیم و مطالب متناسب با کتاب درسی.</p><span class="tag">بر اساس پایه</span><br><button onclick="showInfo('قرآن و آموزش دینی')">مشاهده درس‌ها</button></article>
+  </div>
+  <p id="empty" class="muted" hidden>موضوعی پیدا نشد. عبارت دیگری را جست‌وجو کن.</p>
+</div></section>
+
+<section><div class="wrap"><div class="banner"><div><h2>با تمرین، یادگیری ماندگار می‌شود.</h2><p>هر بار کمی تمرین کن و پیشرفت خودت را ببین.</p></div><a class="primary" href="#quiz">رفتن به آزمون</a></div></div></section>
+
+<section id="quiz"><div class="wrap"><div class="section-head"><div><h2>آزمون کوتاه</h2><p class="muted">یک پرسش نمونه برای گرم‌کردن ذهن!</p></div></div>
+  <div class="quiz"><strong>حاصل ۷ × ۸ چند می‌شود؟</strong>
+    <button class="option" onclick="answer(false)">۵۴</button><button class="option" onclick="answer(true)">۵۶</button><button class="option" onclick="answer(false)">۶۴</button>
+    <div id="feedback" aria-live="polite"></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>🎓 مدرسه هوشمند</strong><p>یادگیری ساده‌تر برای همه دانش‌آموزان.</p></div><small>این نسخه، نمونه اولیه وب‌سایت آموزشی است. محتوای هر پایه باید با کتاب‌های درسی همان سال تطبیق داده شود.</small></div></footer>
+<script>
+const search=document.getElementById('search'), grade=document.getElementById('grade');
+function filterCards(){const q=search.value.trim().toLowerCase();let shown=0;document.querySelectorAll('.card').forEach(c=>{const ok=c.dataset.name.toLowerCase().includes(q);c.hidden=!ok;if(ok)shown++});document.getElementById('empty').hidden=shown!==0}
+search.addEventListener('input',filterCards);grade.addEventListener('change',()=>{document.querySelector('#subjects').scrollIntoView({behavior:'smooth'})});
+function showInfo(subject){alert('بخش '+subject+' انتخاب شد. در نسخه بعدی می‌توان درس‌نامه‌ها، ویدئوها و تمرین‌های هر پایه را به این قسمت اضافه کرد.')}
+function answer(correct){document.getElementById('feedback').textContent=correct?'آفرین! پاسخ درست است. 🌟':'یک بار دیگر فکر کن و دوباره تلاش کن.';document.getElementById('feedback').style.color=correct?'#16845d':'#b05a20'}
+</script>
+</body></html>
